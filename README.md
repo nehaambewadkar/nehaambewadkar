@@ -153,6 +153,6 @@ alt="Email">
 
 ### 💡 Learning • Building • Solving • Improving
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile!!!
 
 </div>
