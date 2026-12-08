@@ -35,7 +35,7 @@ alt="Girl coding animation">
 ---
 
 ## 👩‍💻 About Me
-I'm a Computer Science Engineering graduate-in-progress with a passion for technology, innovation, and continuous learning. I enjoy exploring new ideas, embracing challenges, and transforming concepts into meaningful solutions.
+I'm a Computer Science Engineering Student with a passion for technology, innovation, and continuous learning. I enjoy exploring new ideas, embracing challenges, and transforming concepts into meaningful solutions.
 
 I believe that growth comes from curiosity, creativity, and the willingness to step beyond comfort zones. My interests lie in Artificial Intelligence, Machine Learning, and Software Development, where I enjoy exploring how technology can make a real-world difference.
 
